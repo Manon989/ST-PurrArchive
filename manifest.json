@@ -1,1 +1,11 @@
-{"display_name":"PurrArchive · 猫猫存档馆","loading_order":100,"requires":[],"optional":[],"js":"index.js","css":"style.css","author":"PurrArchive","version":"0.1.0","homePage":""}
+{
+  "display_name": "PurrArchive · 猫猫存档馆",
+  "loading_order": 100,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "css": "style.css",
+  "author": "PurrArchive",
+  "version": "0.1.1",
+  "homePage": ""
+}
